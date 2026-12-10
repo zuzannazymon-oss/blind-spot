@@ -1,0 +1,222 @@
+[gd_scene format=3 uid="uid://bik87k25jsg5j"]
+
+[ext_resource type="Script" path="res://skrypty/pokoj.gd" id="pokoj_script"]
+[ext_resource type="Texture2D" path="res://grafika/serce-zycie.png" id="serce_hud"]
+[ext_resource type="Texture2D" path="res://grafika/klucz-serce.png" id="serce"]
+[ext_resource type="Texture2D" path="res://grafika/klucz-romb.png" id="romb"]
+[ext_resource type="Texture2D" path="res://grafika/klucz-gwiazda.png" id="gwiazda"]
+
+[ext_resource type="PackedScene" uid="uid://cjmr0osfyww4m" path="res://sceny/blok_wiezienny.tscn" id="1_blok"]
+[ext_resource type="Script" uid="uid://dq6ovwq0kutrv" path="res://skrypty/gracz.gd" id="2_a7w3d"]
+[ext_resource type="Texture2D" path="res://grafika/tlo.png" id="tex_tlo"]
+[ext_resource type="Texture2D" path="res://grafika/enter.png" id="tex_enter"]
+[ext_resource type="Texture2D" path="res://grafika/exit_closed.png" id="tex_exit"]
+[ext_resource type="Texture2D" path="res://grafika/police.png" id="tex_police"]
+[ext_resource type="Texture2D" path="res://grafika/prisoner.png" id="tex_prisoner"]
+[ext_resource type="Script" uid="uid://uooxcrdkifj8" path="res://skrypty/straznik.gd" id="5_dnduv"]
+
+[ext_resource type="Script" path="res://skrypty/mapa_patrolu.gd" id="mapa_patrolu"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_t83wf"]
+radius = 16.878721
+
+[sub_resource type="CircleShape2D" id="ProgWyjscia"]
+radius = 21.0
+
+[sub_resource type="CircleShape2D" id="CialoKota"]
+radius = 24.0
+
+[sub_resource type="CircleShape2D" id="ObszarKlucza"]
+radius = 19.0
+
+[node name="Node2D" type="Node2D" unique_id=1735457578]
+script = ExtResource("pokoj_script")
+
+
+[node name="Tlo" type="Sprite2D" parent="."]
+centered = false
+texture = ExtResource("tex_tlo")
+
+[node name="BlokWiezienny" parent="." unique_id=725944167 instance=ExtResource("1_blok")]
+visible = false
+
+[node name="Wejscie" type="Sprite2D" parent="."]
+position = Vector2(73, 477)
+scale = Vector2(0.105, 0.105)
+texture_filter = 4
+texture = ExtResource("tex_enter")
+
+[node name="Wyjscie" type="Area2D" parent="."]
+position = Vector2(897, 493)
+collision_layer = 0
+
+[node name="Prog" type="CollisionShape2D" parent="Wyjscie"]
+position = Vector2(-9, 8)
+shape = SubResource("ProgWyjscia")
+
+[node name="Grafika" type="Sprite2D" parent="Wyjscie"]
+scale = Vector2(0.07655, 0.07655)
+texture_filter = 4
+texture = ExtResource("tex_exit")
+
+[node name="Klucze" type="Node2D" parent="."]
+
+[node name="Serce" type="Area2D" parent="Klucze"]
+position = Vector2(95, 104)
+collision_layer = 0
+
+[node name="Ikona" type="Sprite2D" parent="Klucze/Serce"]
+scale = Vector2(1.75, 1.75)
+texture_filter = 1
+texture = ExtResource("serce")
+
+[node name="Obszar" type="CollisionShape2D" parent="Klucze/Serce"]
+shape = SubResource("ObszarKlucza")
+
+[node name="Romb" type="Area2D" parent="Klucze"]
+position = Vector2(851, 120)
+collision_layer = 0
+
+[node name="Ikona" type="Sprite2D" parent="Klucze/Romb"]
+scale = Vector2(1.75, 1.75)
+texture_filter = 1
+texture = ExtResource("romb")
+
+[node name="Obszar" type="CollisionShape2D" parent="Klucze/Romb"]
+shape = SubResource("ObszarKlucza")
+
+[node name="Gwiazda" type="Area2D" parent="Klucze"]
+position = Vector2(552, 433)
+collision_layer = 0
+
+[node name="Ikona" type="Sprite2D" parent="Klucze/Gwiazda"]
+scale = Vector2(1.75, 1.75)
+texture_filter = 1
+texture = ExtResource("gwiazda")
+
+[node name="Obszar" type="CollisionShape2D" parent="Klucze/Gwiazda"]
+shape = SubResource("ObszarKlucza")
+
+[node name="Gracz" type="CharacterBody2D" parent="." unique_id=1551886640]
+position = Vector2(129, 477)
+script = ExtResource("2_a7w3d")
+
+[node name="Sprite2D" type="Sprite2D" parent="Gracz" unique_id=1723313259]
+scale = Vector2(0.037, 0.037)
+texture_filter = 4
+texture = ExtResource("tex_prisoner")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Gracz" unique_id=1474338847]
+shape = SubResource("CircleShape2D_t83wf")
+
+[node name="Straznik" type="CharacterBody2D" parent="." unique_id=295903700]
+collision_layer = 0
+motion_mode = 1
+position = Vector2(300, 90)
+script = ExtResource("5_dnduv")
+
+[node name="Kolizja" type="CollisionShape2D" parent="Straznik"]
+shape = SubResource("CialoKota")
+
+[node name="Zlapanie" type="Area2D" parent="Straznik"]
+collision_layer = 0
+
+[node name="Obszar" type="CollisionShape2D" parent="Straznik/Zlapanie"]
+shape = SubResource("CialoKota")
+
+[node name="Sprite2D" type="Sprite2D" parent="Straznik" unique_id=1202680398]
+scale = Vector2(0.046, 0.046)
+texture_filter = 4
+texture = ExtResource("tex_police")
+
+[node name="Stan" type="Label" parent="Straznik" unique_id=366626504]
+horizontal_alignment = 1
+theme_override_constants/outline_size = 3
+offset_left = -52.0
+offset_top = -52.0
+offset_right = 52.0
+offset_bottom = -29.0
+text = "PATROL"
+
+[node name="punktA" type="Marker2D" parent="." unique_id=827988691]
+position = Vector2(300, 90)
+
+[node name="punktB" type="Marker2D" parent="." unique_id=1044347859]
+position = Vector2(640, 90)
+
+[node name="punktC" type="Marker2D" parent="." unique_id=450937584]
+position = Vector2(640, 270)
+
+[node name="punktD" type="Marker2D" parent="." unique_id=928186007]
+position = Vector2(300, 270)
+
+[node name="HUD" type="CanvasLayer" parent="."]
+
+[node name="Zlapana" type="Label" parent="HUD"]
+visible = false
+anchor_right = 1.0
+offset_top = 65.0
+horizontal_alignment = 1
+theme_override_font_sizes/font_size = 32
+theme_override_constants/outline_size = 8
+theme_override_colors/font_color = Color(1, 0.72, 0.85, 1)
+text = "Złapana!  −1 życie"
+
+[node name="Zycia" type="HBoxContainer" parent="HUD"]
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -158.0
+offset_right = -21.0
+offset_top = 18.0
+theme_override_constants/separation = 10
+texture_filter = 1
+
+[node name="Serce1" type="TextureRect" parent="HUD/Zycia"]
+custom_minimum_size = Vector2(39, 36)
+texture = ExtResource("serce_hud")
+expand_mode = 1
+
+[node name="Serce2" type="TextureRect" parent="HUD/Zycia"]
+custom_minimum_size = Vector2(39, 36)
+texture = ExtResource("serce_hud")
+expand_mode = 1
+
+[node name="Serce3" type="TextureRect" parent="HUD/Zycia"]
+custom_minimum_size = Vector2(39, 36)
+texture = ExtResource("serce_hud")
+expand_mode = 1
+
+[node name="Licznik" type="Label" parent="HUD"]
+offset_left = 22.0
+offset_top = 18.0
+theme_override_constants/outline_size = 5
+
+[node name="EkranWygranej" type="CanvasLayer" parent="."]
+layer = 2
+visible = false
+
+[node name="Tlo" type="ColorRect" parent="EkranWygranej"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0.03, 0.05, 0.09, 0.85)
+
+[node name="Tytul" type="Label" parent="EkranWygranej/Tlo"]
+anchor_right = 1.0
+anchor_bottom = 0.5
+horizontal_alignment = 1
+vertical_alignment = 2
+theme_override_font_sizes/font_size = 40
+text = "Ucieczka udana!"
+
+[node name="Restart" type="Label" parent="EkranWygranej/Tlo"]
+anchor_top = 0.5
+anchor_right = 1.0
+offset_top = 12.0
+horizontal_alignment = 1
+text = "Naciśnij R, aby zagrać ponownie"
+
+[connection signal="body_entered" from="Wyjscie" to="." method="_on_wyjscie_body_entered"]
+[connection signal="body_entered" from="Straznik/Zlapanie" to="." method="_on_zlapanie_body_entered"]
+
+[node name="MapaPatrolu" type="NavigationRegion2D" parent="."]
+script = ExtResource("mapa_patrolu")

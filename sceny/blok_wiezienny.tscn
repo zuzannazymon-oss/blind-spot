@@ -1,0 +1,371 @@
+[gd_scene format=3 uid="uid://cjmr0osfyww4m"]
+
+[sub_resource type="RectangleShape2D" id="MurGorny"]
+size = Vector2(960, 16)
+
+[sub_resource type="RectangleShape2D" id="MurDolny"]
+size = Vector2(960, 16)
+
+[sub_resource type="RectangleShape2D" id="MurLewy"]
+size = Vector2(16, 544)
+
+[sub_resource type="RectangleShape2D" id="MurPrawy"]
+size = Vector2(16, 544)
+
+[sub_resource type="RectangleShape2D" id="CeleZachodnie"]
+size = Vector2(16, 160)
+
+[sub_resource type="RectangleShape2D" id="CeleWschodnie"]
+size = Vector2(16, 160)
+
+[sub_resource type="RectangleShape2D" id="so1y4"]
+size = Vector2(208, 80)
+
+[sub_resource type="RectangleShape2D" id="Magazyn"]
+size = Vector2(168, 64)
+
+[sub_resource type="RectangleShape2D" id="Pralnia"]
+size = Vector2(166, 64)
+
+[sub_resource type="RectangleShape2D" id="Przegroda"]
+size = Vector2(16, 160)
+
+[node name="BlokWiezienny" type="Node2D" unique_id=1611296214]
+
+[node name="Posadzka" type="Polygon2D" parent="." unique_id=978251130]
+color = Color(0.13333334, 0.18039216, 0.22352941, 1)
+polygon = PackedVector2Array(0, 0, 960, 0, 960, 576, 0, 576)
+
+[node name="SpoinaX1" type="Polygon2D" parent="Posadzka" unique_id=1633279191]
+position = Vector2(48, 0)
+color = Color(0.16470589, 0.21960784, 0.26666668, 1)
+polygon = PackedVector2Array(0, 0, 1, 0, 1, 576, 0, 576)
+
+[node name="SpoinaX2" type="Polygon2D" parent="Posadzka" unique_id=857977452]
+position = Vector2(96, 0)
+color = Color(0.16470589, 0.21960784, 0.26666668, 1)
+polygon = PackedVector2Array(0, 0, 1, 0, 1, 576, 0, 576)
+
+[node name="SpoinaX3" type="Polygon2D" parent="Posadzka" unique_id=6596688]
+position = Vector2(144, 0)
+color = Color(0.16470589, 0.21960784, 0.26666668, 1)
+polygon = PackedVector2Array(0, 0, 1, 0, 1, 576, 0, 576)
+
+[node name="SpoinaX4" type="Polygon2D" parent="Posadzka" unique_id=496778723]
+position = Vector2(192, 0)
+color = Color(0.16470589, 0.21960784, 0.26666668, 1)
+polygon = PackedVector2Array(0, 0, 1, 0, 1, 576, 0, 576)
+
+[node name="SpoinaX5" type="Polygon2D" parent="Posadzka" unique_id=649051727]
+position = Vector2(240, 0)
+color = Color(0.16470589, 0.21960784, 0.26666668, 1)
+polygon = PackedVector2Array(0, 0, 1, 0, 1, 576, 0, 576)
+
+[node name="SpoinaX6" type="Polygon2D" parent="Posadzka" unique_id=1224899483]
+position = Vector2(288, 0)
+color = Color(0.16470589, 0.21960784, 0.26666668, 1)
+polygon = PackedVector2Array(0, 0, 1, 0, 1, 576, 0, 576)
+
+[node name="SpoinaX7" type="Polygon2D" parent="Posadzka" unique_id=827498962]
+position = Vector2(336, 0)
+color = Color(0.16470589, 0.21960784, 0.26666668, 1)
+polygon = PackedVector2Array(0, 0, 1, 0, 1, 576, 0, 576)
+
+[node name="SpoinaX8" type="Polygon2D" parent="Posadzka" unique_id=117427337]
+position = Vector2(384, 0)
+color = Color(0.16470589, 0.21960784, 0.26666668, 1)
+polygon = PackedVector2Array(0, 0, 1, 0, 1, 576, 0, 576)
+
+[node name="SpoinaX9" type="Polygon2D" parent="Posadzka" unique_id=742632096]
+position = Vector2(432, 0)
+color = Color(0.16470589, 0.21960784, 0.26666668, 1)
+polygon = PackedVector2Array(0, 0, 1, 0, 1, 576, 0, 576)
+
+[node name="SpoinaX10" type="Polygon2D" parent="Posadzka" unique_id=1801807606]
+position = Vector2(480, 0)
+color = Color(0.16470589, 0.21960784, 0.26666668, 1)
+polygon = PackedVector2Array(0, 0, 1, 0, 1, 576, 0, 576)
+
+[node name="SpoinaX11" type="Polygon2D" parent="Posadzka" unique_id=1896331318]
+position = Vector2(528, 0)
+color = Color(0.16470589, 0.21960784, 0.26666668, 1)
+polygon = PackedVector2Array(0, 0, 1, 0, 1, 576, 0, 576)
+
+[node name="SpoinaX12" type="Polygon2D" parent="Posadzka" unique_id=1412498712]
+position = Vector2(576, 0)
+color = Color(0.16470589, 0.21960784, 0.26666668, 1)
+polygon = PackedVector2Array(0, 0, 1, 0, 1, 576, 0, 576)
+
+[node name="SpoinaX13" type="Polygon2D" parent="Posadzka" unique_id=251332512]
+position = Vector2(624, 0)
+color = Color(0.16470589, 0.21960784, 0.26666668, 1)
+polygon = PackedVector2Array(0, 0, 1, 0, 1, 576, 0, 576)
+
+[node name="SpoinaX14" type="Polygon2D" parent="Posadzka" unique_id=699542496]
+position = Vector2(672, 0)
+color = Color(0.16470589, 0.21960784, 0.26666668, 1)
+polygon = PackedVector2Array(0, 0, 1, 0, 1, 576, 0, 576)
+
+[node name="SpoinaX15" type="Polygon2D" parent="Posadzka" unique_id=1492149363]
+position = Vector2(720, 0)
+color = Color(0.16470589, 0.21960784, 0.26666668, 1)
+polygon = PackedVector2Array(0, 0, 1, 0, 1, 576, 0, 576)
+
+[node name="SpoinaX16" type="Polygon2D" parent="Posadzka" unique_id=1727030760]
+position = Vector2(768, 0)
+color = Color(0.16470589, 0.21960784, 0.26666668, 1)
+polygon = PackedVector2Array(0, 0, 1, 0, 1, 576, 0, 576)
+
+[node name="SpoinaX17" type="Polygon2D" parent="Posadzka" unique_id=426948565]
+position = Vector2(816, 0)
+color = Color(0.16470589, 0.21960784, 0.26666668, 1)
+polygon = PackedVector2Array(0, 0, 1, 0, 1, 576, 0, 576)
+
+[node name="SpoinaX18" type="Polygon2D" parent="Posadzka" unique_id=1837822275]
+position = Vector2(864, 0)
+color = Color(0.16470589, 0.21960784, 0.26666668, 1)
+polygon = PackedVector2Array(0, 0, 1, 0, 1, 576, 0, 576)
+
+[node name="SpoinaX19" type="Polygon2D" parent="Posadzka" unique_id=1680475493]
+position = Vector2(912, 0)
+color = Color(0.16470589, 0.21960784, 0.26666668, 1)
+polygon = PackedVector2Array(0, 0, 1, 0, 1, 576, 0, 576)
+
+[node name="SpoinaY1" type="Polygon2D" parent="Posadzka" unique_id=216093944]
+position = Vector2(0, 48)
+color = Color(0.16470589, 0.21960784, 0.26666668, 1)
+polygon = PackedVector2Array(0, 0, 960, 0, 960, 1, 0, 1)
+
+[node name="SpoinaY2" type="Polygon2D" parent="Posadzka" unique_id=1090102755]
+position = Vector2(0, 96)
+color = Color(0.16470589, 0.21960784, 0.26666668, 1)
+polygon = PackedVector2Array(0, 0, 960, 0, 960, 1, 0, 1)
+
+[node name="SpoinaY3" type="Polygon2D" parent="Posadzka" unique_id=813317709]
+position = Vector2(0, 144)
+color = Color(0.16470589, 0.21960784, 0.26666668, 1)
+polygon = PackedVector2Array(0, 0, 960, 0, 960, 1, 0, 1)
+
+[node name="SpoinaY4" type="Polygon2D" parent="Posadzka" unique_id=24072151]
+position = Vector2(0, 192)
+color = Color(0.16470589, 0.21960784, 0.26666668, 1)
+polygon = PackedVector2Array(0, 0, 960, 0, 960, 1, 0, 1)
+
+[node name="SpoinaY5" type="Polygon2D" parent="Posadzka" unique_id=2113469787]
+position = Vector2(0, 240)
+color = Color(0.16470589, 0.21960784, 0.26666668, 1)
+polygon = PackedVector2Array(0, 0, 960, 0, 960, 1, 0, 1)
+
+[node name="SpoinaY6" type="Polygon2D" parent="Posadzka" unique_id=1975187994]
+position = Vector2(0, 288)
+color = Color(0.16470589, 0.21960784, 0.26666668, 1)
+polygon = PackedVector2Array(0, 0, 960, 0, 960, 1, 0, 1)
+
+[node name="SpoinaY7" type="Polygon2D" parent="Posadzka" unique_id=469944552]
+position = Vector2(0, 336)
+color = Color(0.16470589, 0.21960784, 0.26666668, 1)
+polygon = PackedVector2Array(0, 0, 960, 0, 960, 1, 0, 1)
+
+[node name="SpoinaY8" type="Polygon2D" parent="Posadzka" unique_id=1991625033]
+position = Vector2(0, 384)
+color = Color(0.16470589, 0.21960784, 0.26666668, 1)
+polygon = PackedVector2Array(0, 0, 960, 0, 960, 1, 0, 1)
+
+[node name="SpoinaY9" type="Polygon2D" parent="Posadzka" unique_id=2058532507]
+position = Vector2(0, 432)
+color = Color(0.16470589, 0.21960784, 0.26666668, 1)
+polygon = PackedVector2Array(0, 0, 960, 0, 960, 1, 0, 1)
+
+[node name="SpoinaY10" type="Polygon2D" parent="Posadzka" unique_id=1561921108]
+position = Vector2(0, 480)
+color = Color(0.16470589, 0.21960784, 0.26666668, 1)
+polygon = PackedVector2Array(0, 0, 960, 0, 960, 1, 0, 1)
+
+[node name="SpoinaY11" type="Polygon2D" parent="Posadzka" unique_id=571550607]
+position = Vector2(0, 528)
+color = Color(0.16470589, 0.21960784, 0.26666668, 1)
+polygon = PackedVector2Array(0, 0, 960, 0, 960, 1, 0, 1)
+
+[node name="Sciany" type="Node2D" parent="." unique_id=382144952]
+
+[node name="MurGorny" type="StaticBody2D" parent="Sciany" unique_id=171025692]
+
+[node name="Mur" type="Polygon2D" parent="Sciany/MurGorny" unique_id=904694912]
+color = Color(0.32156864, 0.40784314, 0.4745098, 1)
+polygon = PackedVector2Array(0, 0, 960, 0, 960, 16, 0, 16)
+
+[node name="Krawedz" type="Polygon2D" parent="Sciany/MurGorny" unique_id=851408243]
+color = Color(0.54509807, 0.6392157, 0.6745098, 1)
+polygon = PackedVector2Array(0, 0, 960, 0, 960, 3, 0, 3)
+
+[node name="Kolizja" type="CollisionShape2D" parent="Sciany/MurGorny" unique_id=994693805]
+position = Vector2(480, 8)
+shape = SubResource("MurGorny")
+
+[node name="MurDolny" type="StaticBody2D" parent="Sciany" unique_id=336240661]
+position = Vector2(0, 560)
+
+[node name="Mur" type="Polygon2D" parent="Sciany/MurDolny" unique_id=1023175262]
+color = Color(0.32156864, 0.40784314, 0.4745098, 1)
+polygon = PackedVector2Array(0, 0, 960, 0, 960, 16, 0, 16)
+
+[node name="Krawedz" type="Polygon2D" parent="Sciany/MurDolny" unique_id=1647272856]
+color = Color(0.54509807, 0.6392157, 0.6745098, 1)
+polygon = PackedVector2Array(0, 0, 960, 0, 960, 3, 0, 3)
+
+[node name="Kolizja" type="CollisionShape2D" parent="Sciany/MurDolny" unique_id=1936286241]
+position = Vector2(480, 8)
+shape = SubResource("MurDolny")
+
+[node name="MurLewy" type="StaticBody2D" parent="Sciany" unique_id=1241298043]
+position = Vector2(0, 16)
+
+[node name="Mur" type="Polygon2D" parent="Sciany/MurLewy" unique_id=868339796]
+color = Color(0.32156864, 0.40784314, 0.4745098, 1)
+polygon = PackedVector2Array(0, 0, 16, 0, 16, 544, 0, 544)
+
+[node name="Krawedz" type="Polygon2D" parent="Sciany/MurLewy" unique_id=549439581]
+color = Color(0.54509807, 0.6392157, 0.6745098, 1)
+polygon = PackedVector2Array(0, 0, 16, 0, 16, 3, 0, 3)
+
+[node name="Kolizja" type="CollisionShape2D" parent="Sciany/MurLewy" unique_id=1325289288]
+position = Vector2(8, 272)
+shape = SubResource("MurLewy")
+
+[node name="MurPrawy" type="StaticBody2D" parent="Sciany" unique_id=1793639888]
+position = Vector2(944, 16)
+
+[node name="Mur" type="Polygon2D" parent="Sciany/MurPrawy" unique_id=647291776]
+color = Color(0.32156864, 0.40784314, 0.4745098, 1)
+polygon = PackedVector2Array(0, 0, 16, 0, 16, 544, 0, 544)
+
+[node name="Krawedz" type="Polygon2D" parent="Sciany/MurPrawy" unique_id=1050514198]
+color = Color(0.54509807, 0.6392157, 0.6745098, 1)
+polygon = PackedVector2Array(0, 0, 16, 0, 16, 3, 0, 3)
+
+[node name="Kolizja" type="CollisionShape2D" parent="Sciany/MurPrawy" unique_id=2146443747]
+position = Vector2(8, 272)
+shape = SubResource("MurPrawy")
+
+[node name="CeleZachodnie" type="StaticBody2D" parent="Sciany" unique_id=1197744856]
+position = Vector2(174, 16)
+
+[node name="Mur" type="Polygon2D" parent="Sciany/CeleZachodnie" unique_id=180502696]
+color = Color(0.32156864, 0.40784314, 0.4745098, 1)
+polygon = PackedVector2Array(0, 0, 16, 0, 16, 160, 0, 160)
+
+[node name="Krawedz" type="Polygon2D" parent="Sciany/CeleZachodnie" unique_id=753306441]
+color = Color(0.54509807, 0.6392157, 0.6745098, 1)
+polygon = PackedVector2Array(0, 0, 16, 0, 16, 3, 0, 3)
+
+[node name="Kolizja" type="CollisionShape2D" parent="Sciany/CeleZachodnie" unique_id=270805589]
+position = Vector2(8, 80)
+shape = SubResource("CeleZachodnie")
+
+[node name="CeleWschodnie" type="StaticBody2D" parent="Sciany" unique_id=2060222557]
+position = Vector2(738, 16)
+
+[node name="Mur" type="Polygon2D" parent="Sciany/CeleWschodnie" unique_id=1910553234]
+color = Color(0.32156864, 0.40784314, 0.4745098, 1)
+polygon = PackedVector2Array(0, 0, 16, 0, 16, 160, 0, 160)
+
+[node name="Krawedz" type="Polygon2D" parent="Sciany/CeleWschodnie" unique_id=324442288]
+color = Color(0.54509807, 0.6392157, 0.6745098, 1)
+polygon = PackedVector2Array(0, 0, 16, 0, 16, 3, 0, 3)
+
+[node name="Kolizja" type="CollisionShape2D" parent="Sciany/CeleWschodnie" unique_id=719411452]
+position = Vector2(8, 80)
+shape = SubResource("CeleWschodnie")
+
+[node name="Dyżurka" type="StaticBody2D" parent="Sciany" unique_id=1119752693]
+position = Vector2(366, 136)
+
+[node name="Mur" type="Polygon2D" parent="Sciany/Dyżurka" unique_id=1139735316]
+color = Color(0.32156864, 0.40784314, 0.4745098, 1)
+polygon = PackedVector2Array(0, 0, 208, 0, 208, 80, 0, 80)
+
+[node name="Krawedz" type="Polygon2D" parent="Sciany/Dyżurka" unique_id=587117532]
+color = Color(0.54509807, 0.6392157, 0.6745098, 1)
+polygon = PackedVector2Array(0, 0, 208, 0, 208, 3, 0, 3)
+
+[node name="Kolizja" type="CollisionShape2D" parent="Sciany/Dyżurka" unique_id=1626981032]
+position = Vector2(104, 40)
+shape = SubResource("so1y4")
+
+[node name="Magazyn" type="StaticBody2D" parent="Sciany" unique_id=228711798]
+position = Vector2(230, 328)
+
+[node name="Mur" type="Polygon2D" parent="Sciany/Magazyn" unique_id=235951068]
+color = Color(0.32156864, 0.40784314, 0.4745098, 1)
+polygon = PackedVector2Array(0, 0, 168, 0, 168, 64, 0, 64)
+
+[node name="Krawedz" type="Polygon2D" parent="Sciany/Magazyn" unique_id=969861541]
+color = Color(0.54509807, 0.6392157, 0.6745098, 1)
+polygon = PackedVector2Array(0, 0, 168, 0, 168, 3, 0, 3)
+
+[node name="Kolizja" type="CollisionShape2D" parent="Sciany/Magazyn" unique_id=132699243]
+position = Vector2(84, 32)
+shape = SubResource("Magazyn")
+
+[node name="Pralnia" type="StaticBody2D" parent="Sciany" unique_id=1337053775]
+position = Vector2(608, 328)
+
+[node name="Mur" type="Polygon2D" parent="Sciany/Pralnia" unique_id=939066811]
+color = Color(0.32156864, 0.40784314, 0.4745098, 1)
+polygon = PackedVector2Array(0, 0, 166, 0, 166, 64, 0, 64)
+
+[node name="Krawedz" type="Polygon2D" parent="Sciany/Pralnia" unique_id=692132631]
+color = Color(0.54509807, 0.6392157, 0.6745098, 1)
+polygon = PackedVector2Array(0, 0, 166, 0, 166, 3, 0, 3)
+
+[node name="Kolizja" type="CollisionShape2D" parent="Sciany/Pralnia" unique_id=686229289]
+position = Vector2(83, 32)
+shape = SubResource("Pralnia")
+
+[node name="Przegroda" type="StaticBody2D" parent="Sciany" unique_id=851676693]
+position = Vector2(470, 400)
+
+[node name="Mur" type="Polygon2D" parent="Sciany/Przegroda" unique_id=1013714526]
+color = Color(0.32156864, 0.40784314, 0.4745098, 1)
+polygon = PackedVector2Array(0, 0, 16, 0, 16, 160, 0, 160)
+
+[node name="Krawedz" type="Polygon2D" parent="Sciany/Przegroda" unique_id=602122154]
+color = Color(0.54509807, 0.6392157, 0.6745098, 1)
+polygon = PackedVector2Array(0, 0, 16, 0, 16, 3, 0, 3)
+
+[node name="Kolizja" type="CollisionShape2D" parent="Sciany/Przegroda" unique_id=1294761569]
+position = Vector2(8, 80)
+shape = SubResource("Przegroda")
+
+[node name="Oznaczenia" type="Node2D" parent="." unique_id=591681587]
+
+[node name="CelaA" type="Label" parent="Oznaczenia" unique_id=965206812]
+offset_left = 45.0
+offset_top = 58.0
+theme_override_colors/font_color = Color(0.8745098, 0.77254903, 0.5529412, 1)
+text = "CELA 01"
+
+[node name="CelaB" type="Label" parent="Oznaczenia" unique_id=26026819]
+offset_left = 815.0
+offset_top = 58.0
+theme_override_colors/font_color = Color(0.8745098, 0.77254903, 0.5529412, 1)
+text = "CELA 02"
+
+[node name="Start" type="Label" parent="Oznaczenia" unique_id=236433064]
+offset_left = 52.0
+offset_top = 474.0
+theme_override_colors/font_color = Color(0.8745098, 0.77254903, 0.5529412, 1)
+text = "START"
+
+[node name="Wyjscie" type="Label" parent="Oznaczenia" unique_id=1961569240]
+offset_left = 818.0
+offset_top = 476.0
+theme_override_colors/font_color = Color(0.8745098, 0.77254903, 0.5529412, 1)
+text = "WYJŚCIE"
+
+[node name="Dyzurka" type="Label" parent="Oznaczenia" unique_id=1022210923]
+offset_left = 420.0
+offset_top = 158.0
+theme_override_colors/font_color = Color(0.8745098, 0.77254903, 0.5529412, 1)
+text = "DYŻURKA"
+
