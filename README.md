@@ -63,6 +63,10 @@ Dwa pomysły już trafiły do gry. Myszka zostawia za sobą drobne ślady łapek
 
 Na koniec ogarnęłam GitHuba, bo wcześniej nie korzystałam a okazał bardzo pomocny i przydatny w przechowywaniu dokumentacji mojej pracy.
 
+## Przydatne terminy
+
+
+
 ## Gdzie czego szukać
 
 ### Katalog główny — od tego zacznij
