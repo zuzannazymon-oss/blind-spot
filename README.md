@@ -34,13 +34,11 @@ Jeśli schowasz się za ścianą, kot pójdzie tam, gdzie ostatnio cię widział
 
 Docelowo chciałabym nauczyć się Unreal Engine, ale na start szukałam silnika, w którym mogłabym zacząć od małej gry 2D. Po krótkim researchu wybrałam Godota. Uczyłam się z tutoriali na YT, bardzoo polecam kanał 'Brackeys' oraz 'Clear Code', tłumaczą tam w takim luźnym stylu np o poruszaniu postacią w 2D, kolizjach i ogólnych podstawach GDScriptu. Potem próbowałam wykorzystać to na swojej planszy.
 
-**Co zrobiłam sama, a w czym pomógł mi Codex?**
-
 Pierwsze zmiany w sterowaniu wpisywałam sama w Godocie, korzystając z podpowiedzi. Pamiętam linijkę `velocity.x = 0`. Sprawdziłam ją, trzymając strzałkę w prawo i puszczając ją w połowie pokoju. Umiem wyjaśnić, czemu myszka wtedy staje: zeruję jej prędkość w poziomie. Gdybym zamiast tego wyzerowała `position.x`, myszka przeskoczyłaby na współrzędną x = 0. Sama rozstawiłam też punkty patrolu i sprawdzałam w grze, przy którym kot skręca i co robi, kiedy mnie zgubi.
 
-Przy mapie przejść i trudniejszych częściach skryptu kota Codex proponował kod i na moją prośbę wpisywał go do projektu. Tak powstał m.in. kod, który uwzględnia ściany i rozmiar kota przy wyznaczaniu drogi. Później Codex pomógł mi rozdzielić zachowanie kota na pościg, szukanie i patrol. Najłatwiej mi to opowiedzieć na przykładzie dyżurki: kiedy znikam za rogiem, kot pamięta miejsce, w którym ostatnio mnie widział. To miejsce jest jego celem, a mapa przejść pozwala mu znaleźć drogę wokół ściany.
+Przy mapie przejść i trudniejszych częściach skryptu kota Codex proponował mi kod, tak powstał m.in. skrypt, który uwzględnia ściany i rozmiar kota przy wyznaczaniu drogi. Później rozdzielaliśmy zachowanie kota na pościg, szukanie i patrol. Najłatwiej mi to opowiedzieć na przykładzie dyżurki: kiedy znikam za rogiem, kot pamięta miejsce, w którym ostatnio mnie widział. To miejsce jest jego celem, a mapa przejść pozwala mu znaleźć drogę wokół ściany.
 
-Komentarze w `gracz.gd` dopisywałam własnymi słowami po tym, jak przerobiłam z Codexem obie funkcje linijka po linijce. Przy pozostałych skryptach poprosiłam go o dopisanie komentarzy w podobnym stylu. Dzięki temu mogę wrócić do konkretnej linijki, odpalić grę i sprawdzić, jaki ma efekt.
+Komentarze w `gracz.gd` dopisywałam własnymi słowami po tym, polecam je przeczytać, żeby szybciej zrozumieć kod.
 
 Tak właściwie to już kilka lat temu w podstawówce próbowałam swoich sił w gamedevie, ale była to zabawa w roblox studio z OBY ofc i jakieś podstawowe rozgrywki z żółwiem, albo dzikie labirynty w Pythonie (iykyk). Po tylu godzinach z żółwiem uznałam, że czas na coś szybszego i bardziej w moim stylu. Padło na myszkę w więzieniu. W porównaniu do Pythona wystarczył jeden zły skręt i żółw rysował po ścianie. Uznałam, że w tej grze usunę ten problem. Dlatego dałam ścianom "kolizje", czyli na moje tło nałożyłam niewidzialne prostokąty tam, gdzie narysowałam mury. Dzięki temu myszka musi obiec dyżurkę, bo przez ścianę już się nie przeciśnie.
 
