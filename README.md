@@ -38,31 +38,6 @@ Pierwsze zmiany w sterowaniu wpisywałam sama w Godocie, korzystając z podpowie
 
 Przy mapie przejść i trudniejszych częściach skryptu kota Codex proponował mi kod, tak powstał m.in. skrypt, który uwzględnia ściany i rozmiar kota przy wyznaczaniu drogi. Później rozdzielaliśmy zachowanie kota na pościg, szukanie i patrol. Najłatwiej mi to opowiedzieć na przykładzie dyżurki: kiedy znikam za rogiem, kot pamięta miejsce, w którym ostatnio mnie widział. To miejsce jest jego celem, a mapa przejść pozwala mu znaleźć drogę wokół ściany.
 
-Komentarze w `gracz.gd` dopisywałam własnymi słowami po tym, polecam je przeczytać, żeby szybciej zrozumieć kod.
-
-Tak właściwie to już kilka lat temu w podstawówce próbowałam swoich sił w gamedevie, ale była to zabawa w roblox studio z OBY ofc i jakieś podstawowe rozgrywki z żółwiem, albo dzikie labirynty w Pythonie (iykyk). Po tylu godzinach z żółwiem uznałam, że czas na coś szybszego i bardziej w moim stylu. Padło na myszkę w więzieniu. W porównaniu do Pythona wystarczył jeden zły skręt i żółw rysował po ścianie. Uznałam, że w tej grze usunę ten problem. Dlatego dałam ścianom "kolizje", czyli na moje tło nałożyłam niewidzialne prostokąty tam, gdzie narysowałam mury. Dzięki temu myszka musi obiec dyżurkę, bo przez ścianę już się nie przeciśnie.
-
-**3–4 grudnia 2026**
-Zaczęłam od rozplanowania więzienia i naszkicowania planszy z góry - zrobiłam projekt w Procreate. Jest dość minimalistyczny, ale podoba mi się dobór kolorów oraz faktury pędzli, które użyłam w projekcie. Chciałam, żeby BLIND SPOT miało klimat starych gier 8-bitowych. Na Pintereście zbierałam pomysły na wygląd bohaterów. W ChatGPT wygenerowałam myszkę z kokardką i kota w policyjnej czapce na podstawie moich szkiców, a także logo gry, kratkę wentylacyjną przy wejściu i dwie wersje włazu wyjściowego (otwartą i zamkniętą), a tło więzienia i trzy różowe klucze narysowałam sama. Kiedy wrzuciłam postacie na planszę, poprawiałam je jeszcze tak, żeby wszystko do siebie pasowało pod kątem proporcji i wymiarów.
-
-Oprócz kodu jestem mega dumna, jak finalnie wygląda BLIND SPOT, bo estetyka to trochę mój konik. Zaczęło się od robienia stron w HTML-u i CSS-ie oraz prostych projektów na platformie Canva już w 2020 roku jak miałam 11 lat. Moim ulubionym etapem jest dodawanie efektów, czcionek i palet kolorów (czasami potrafię spędzić nad tym wiele godzin, aby wszystko do siebie pasowało i było przystępne wizualnie dla użytkownika). Przy grze miałam tak samo, tylko tu dochodzi jeszcze to, czy w trakcie ucieczki przed kotem w ogóle zauważysz klucze. Dlatego tyle uwagi poświęciłam kolorom, fakturze podłogi i temu, jak postacie wyglądają na mojej planszy. Dla mnie to podstawa dobrej gry. Chcę, żeby już na pierwszy rzut oka było wiadomo, co się dzieje, a przy okazji żeby po prostu fajnie się na nią patrzyło :).
-
-Na samą rozgrywkę duży wpływ miał Jump King. Pokazali mi go znajomi w pierwszej klasie technikum i trochę przepadłam. Niby tylko skaczesz, a ja siedziałam po nocach, bo po każdym upadku byłam przekonana, że tym razem dobrze wymierzę skok. Chciałam, żeby moja gra też dawała to poczucie. Kot łapie cię tuż przed włazem, a ty już myślisz: „Dobra, jeszcze raz. Teraz pobiegnę drugą stroną dyżurki”. Najciekawsze z moich obserwacji jest to, że pozornie prosta gra 2D może być tak wciągająca. "Nie oceniaj książki po okładce" mówili. 
-
-**5 grudnia 2026 · Pierwsze skrypty i rozmieszczenie elementów na planszy**
-
-Na początku moją myszkę grała ikonka Godota. Pierwszy test był prosty: czy jak puszczę strzałkę, to ikonka się zatrzyma? Potem zauważyłam, że po skosie dostaje darmowe turbo :). Pomogło mi `Input.get_vector()`: kiedy trzymam dwie strzałki naraz, długość wektora kierunku jest ograniczona do 1. Dopiero potem mnożę kierunek przez `SPEED`, żeby ustawić prędkość myszki w pikselach na sekundę. Od tej pory przebiegnięcie kawałka planszy po skosie zajmuje tyle samo czasu co pokonanie tej samej odległości w prawo.
-
-Wokół dyżurki rozstawiłam kotu cztery punkty patrolu, a na planszy schowałam trzy różowe klucze do włazu. Najwięcej kombinowania było z tym, co kot ma zrobić, kiedy zniknę mu za rogiem. Dopóki mnie widzi, zapisuje moją pozycję linijką `ostatnia_widziana_pozycja = gracz.global_position`. Kiedy mnie zgubi, rusza w zapamiętane miejsce. Z pomocą Codexa dodałam `map_get_path()`, żeby umiał po drodze obejść dyżurkę. W końcu mogłam odpalić całą rundę i sprawdzić, czy zdążę zebrać klucze, zanim mnie dopadnie.
-
-**6 grudnia 2026 · Domownicy znaleźli sposób na kota**
-
-Wczoraj sprawdzałam, czy da się zgubić kota za dyżurką. Dzisiaj dałam demo rodzinie i znajomym, a ktoś po prostu ustawił się za strażnikiem i chodził za nim w kółko ◉_◉. Tego akurat nie przewidziałam (╥_╥). Po graniu spisałam ich sugestie, które będę powoli wdrażać.
-
-Dwa pomysły już trafiły do gry. Myszka zostawia za sobą drobne ślady łapek, które po trzech sekundach znikają. Zmieniłam też zasadę złapania. Wcześniej myszka wracała na start z kluczami w kieszeni. Teraz kot jej je zabiera, klucze wracają na swoje miejsca, a właz znów się zamyka. Nawet z wynikiem 3/3 ostatni sprint do wyjścia potrafi się więc źle skończyć.
-
-Na koniec ogarnęłam GitHuba, bo wcześniej nie korzystałam a okazał bardzo pomocny i przydatny w przechowywaniu dokumentacji mojej pracy.
-
 ## Przydatne terminy
 
 
